@@ -1,6 +1,6 @@
 <!-- Futuristic Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00d9ff&height=180&section=header&text=Ayush%20Chauhan&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20Open-Source%20Contributor&descAlignY=60&descSize=18" alt="Ayush Chauhan Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00d9ff&height=180&section=header&text=Ayush%20Chauhan&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%C2%B7%20Open-Source%20Contributor&descAlignY=60&descSize=18" alt="Ayush Chauhan Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Subtitle -->
@@ -41,7 +41,7 @@
 
 ### `// Contribution Graph`
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush-git42&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" alt="Ayush's Contribution Graph" width="98%" />
+  <img src="https://ghchart.rshah.org/00d9ff/Ayush-git42" alt="Ayush's Contribution Graph" width="95%" />
 </p>
 
 ---
