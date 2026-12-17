@@ -5,14 +5,11 @@
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student+%40+MSOT+%C3%97+HIET;Building+clean%2C+interactive+web+experiences;Contributing+to+Open+Source;Exploring+UI%2FUX+%26+Product+Development" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student+%40+MSOT+%C3%97+HIET;Building+clean%2C+interactive+web+experiences;Contributing+to+Open+Source;Shipping+fast+with+modern+AI-assisted+workflows" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ayush-git42&label=PROFILE%20VIEWS&color=00d9ff&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/Ayush-git42?tab=followers">
-    <img src="https://img.shields.io/github/followers/Ayush-git42?label=FOLLOWERS&style=for-the-badge&color=1f2937&labelColor=0d1117" alt="GitHub followers" />
-  </a>
 </p>
 
 ---
@@ -20,6 +17,7 @@
 ### `// About Me`
 - 🎓 First-year B.Tech CSE student at **Mirai School of Technology (MSOT)** × HIET (AKTU)
 - 💻 Building interactive web apps, clean UI templates, and browser mini-games with **HTML, CSS & JavaScript**
+- ⚡ Prototyping fast and leaning into **vibecoding** with modern AI-native IDEs like **Antigravity** to turn ideas into working builds quickly
 - 🌍 Contributing to open-source repositories — focused on responsive, accessible frontend code
 - 🌱 Exploring **C++, UI/UX in Figma, and product development**
 
@@ -27,7 +25,20 @@
 
 ### `// Tech Stack`
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,git,github,figma,vscode&theme=dark" alt="Tech Stack Icons" />
+  <strong>Languages &amp; Web</strong><br/><br/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+</p>
+
+<p align="center">
+  <strong>Tools &amp; Workflow</strong><br/><br/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Antigravity-0d1117?style=for-the-badge&logo=rocket&logoColor=00D9FF" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 ---
@@ -53,7 +64,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ayush-git42&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Ayush-git42&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -61,10 +72,10 @@
 ### `// Connect`
 <p align="center">
   <a href="https://www.linkedin.com/in/ayush-chauhan-0166b4410" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d9ff" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzdaIi8+PC9zdmc+" alt="LinkedIn" />
   </a>
   <a href="mailto:ayushchauhan.dev1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00d9ff" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
