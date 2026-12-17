@@ -49,7 +49,8 @@
 
 ### `// Contribution Graph`
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush-git42&bg_color=0d1117&color=2dd4bf&line=0ea5e9&point=a7f3d0&area=true&area_color=115e59&hide_border=true" alt="Ayush's Contribution Graph" width="98%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ayush-git42&theme=github_dark&utcOffset=5.5" height="170" alt="Productive Time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ayush-git42&theme=github_dark" height="170" alt="Repos per Language" />
 </p>
 
 ---
