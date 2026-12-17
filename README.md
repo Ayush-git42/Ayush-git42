@@ -1,15 +1,15 @@
-<!-- Futuristic Header Banner -->
+<!-- Futuristic Header Banner (Violet / Cyber-Indigo Theme) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00d9ff&height=180&section=header&text=Ayush%20Chauhan&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%C2%B7%20Open-Source%20Contributor&descAlignY=60&descSize=18" alt="Ayush Chauhan Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:3b0764,100:a855f7&height=170&section=header&text=Ayush%20Chauhan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%C2%B7%20Open-Source%20Contributor&descColor=e9d5ff&descAlignY=62&descSize=16" alt="Ayush Chauhan Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student+%40+MSOT+%C3%97+HIET;Building+clean%2C+interactive+web+experiences;Contributing+to+Open+Source;Shipping+fast+with+modern+AI-assisted+workflows" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=620&lines=B.Tech+CSE+Student+%40+MSOT+%C3%97+HIET;Building+clean%2C+interactive+web+experiences;Contributing+to+Open+Source;Shipping+fast+with+modern+AI-assisted+workflows" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ayush-git42&label=PROFILE%20VIEWS&color=00d9ff&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Ayush-git42&label=PROFILE%20VIEWS&color=a855f7&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
@@ -24,22 +24,19 @@
 ---
 
 ### `// Tech Stack`
-<p align="center">
-  <strong>Languages &amp; Web</strong><br/><br/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-</p>
-
-<p align="center">
-  <strong>Tools &amp; Workflow</strong><br/><br/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Antigravity-0d1117?style=for-the-badge&logo=rocket&logoColor=00D9FF" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <strong>Languages &amp; Web</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,js,cpp&theme=dark" alt="Languages & Web" />
+    </td>
+    <td align="center" valign="top" width="50%">
+      <strong>Tools &amp; Workflow</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=vscode,git,github,figma&theme=dark" alt="Tools & Workflow" /><br/>
+      <img src="https://img.shields.io/badge/Antigravity-1e1035?style=for-the-badge&logo=rocket&logoColor=c084fc" alt="Antigravity" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -52,19 +49,19 @@
 
 ### `// Contribution Graph`
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ayush-git42&theme=github_dark" alt="Ayush's Contribution Graph" width="98%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush-git42&bg_color=0d1117&color=c084fc&line=a855f7&point=f3e8ff&area=true&area_color=581c87&hide_border=true" alt="Ayush's Contribution Graph" width="98%" />
 </p>
 
 ---
 
 ### `// GitHub Analytics`
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayush-git42&show_icons=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&hide_border=true" alt="Ayush's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-git42&layout=compact&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayush-git42&show_icons=true&bg_color=0d1117&title_color=c084fc&icon_color=c084fc&text_color=c9d1d9&hide_border=true" alt="Ayush's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-git42&layout=compact&bg_color=0d1117&title_color=c084fc&text_color=c9d1d9&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ayush-git42&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Ayush-git42&background=0d1117&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -80,5 +77,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:00d9ff&height=90&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:3b0764,100:a855f7&height=90&section=footer" width="100%" />
 </p>
